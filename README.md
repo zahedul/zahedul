@@ -1,86 +1,59 @@
-# 👋 Hi, I'm Zahedul Alam
+# Zahedul Alam
 
-🎯 **Lead Software Engineer** | 🇧🇩 Dhaka, Bangladesh  
-🚀 Building scalable backend systems using **Node.js**, **TypeScript**, **Python**, and **AWS**  
-🔧 Passionate about **microservices**, **serverless**, **infrastructure as code**, and **clean architecture**
+**Engineering Leader · Software Architect · Backend & Cloud**<br>
+Lead Software Engineer at Innospace Infotech · Dhaka, Bangladesh
 
-![TypeScript](https://img.shields.io/badge/-TypeScript-3178C6?logo=typescript&logoColor=white&style=for-the-badge)
-![Node.js](https://img.shields.io/badge/-Node.js-339933?logo=node.js&logoColor=white&style=for-the-badge)
-![NestJS](https://img.shields.io/badge/-NestJS-E0234E?logo=nestjs&logoColor=white&style=for-the-badge)
-![JavaScript](https://img.shields.io/badge/-JavaScript-F7DF1E?logo=javascript&logoColor=black&style=for-the-badge)
-![Python](https://img.shields.io/badge/-Python-3776AB?logo=python&logoColor=white&style=for-the-badge)
-![Django](https://img.shields.io/badge/-Django-092E20?logo=django&logoColor=white&style=for-the-badge)
-![PostgreSQL](https://img.shields.io/badge/-PostgreSQL-336791?logo=postgresql&logoColor=white&style=for-the-badge)
-![MySQL](https://img.shields.io/badge/-MySQL-4479A1?logo=mysql&logoColor=white&style=for-the-badge)
-![MongoDB](https://img.shields.io/badge/-MongoDB-47A248?logo=mongodb&logoColor=white&style=for-the-badge)
-![DynamoDB](https://img.shields.io/badge/-DynamoDB-4053D6?logo=amazon-dynamodb&logoColor=white&style=for-the-badge)
-![AWS](https://img.shields.io/badge/-AWS-232F3E?logo=amazon-aws&logoColor=white&style=for-the-badge)
-![Terraform](https://img.shields.io/badge/-Terraform-7B42BC?logo=terraform&logoColor=white&style=for-the-badge)
-![Docker](https://img.shields.io/badge/-Docker-2496ED?logo=docker&logoColor=white&style=for-the-badge)
-![Jenkins](https://img.shields.io/badge/-Jenkins-D24939?logo=jenkins&logoColor=white&style=for-the-badge)
----
+I design, build and modernize distributed systems and cloud-native platforms, and lead the teams that run them. 15+ years across backend engineering, architecture and delivery, mostly with Node.js, NestJS, TypeScript, Python, PostgreSQL and AWS.
 
-## 🧠 What I Do
+[![Website](https://img.shields.io/badge/Website-zahedul.github.io-111?style=flat)](https://zahedul.github.io) [![LinkedIn](https://img.shields.io/badge/LinkedIn-zahedul--alam-0A66C2?logo=linkedin&logoColor=white&style=flat)](https://www.linkedin.com/in/zahedul-alam) [![Email](https://img.shields.io/badge/Email-z.alam015%40gmail.com-EA4335?logo=gmail&logoColor=white&style=flat)](mailto:z.alam015@gmail.com)
 
-- 🛠️ Lead platform and module development at [Flarie](https://www.flarie.com), with a focus on advergaming and high-performance backends  
-- ☁️ Architect event-driven, serverless systems on AWS using DynamoDB, Lambda, SQS, SNS, and more  
-- 📦 Build backend APIs and data pipelines using **NestJS**, **Python**, **Django**, and **FastAPI**  
-- 🔁 Design resilient systems using CI/CD, Terraform, and GitHub Actions  
-- 🧩 Integrate 3rd-party APIs like HubSpot, Zoho, and CRM providers using Adapter + Factory patterns  
-- 👥 Mentor engineers and promote engineering best practices  
+## Currently
 
----
+- Leading a cross-functional team of 12–15 across backend, frontend, UI/UX, QA and project management
+- Driving architecture for enterprise ERP platforms on Node.js, NestJS and PostgreSQL
+- Modernizing legacy systems (Oracle to PostgreSQL) and tuning databases with 40M+ records
+- Running AWS infrastructure (ECS, RDS, S3, CloudFront, ALB) with CI/CD on CodePipeline and GitHub Actions
 
-## 📌 Previous Experience
+## Highlights
 
-- **Craftsmen (via M2Amedia)** – Delivered video streaming & VOD systems used by BBC, DAZN, Sony  
-- **iDare** – Built analytical engines for the petroleum industry using Python, Pandas, NumPy  
-- **Portonics** – Developed payment gateway solutions and subscription systems  
-- **Inovio / Workspace / Bengal Solutions** – Led and delivered full-stack products for global clients  
+- Migrated 12+ microservices from Node.js 14 to 20 at **Flarie**, closing security vulnerabilities and making builds 20x faster
+- Built 12+ CRM integrations (HubSpot, Salesforce, Zoho) on Strategy and Factory patterns, cutting each new one to about two days
+- Optimized backend services for **DAZN**'s global live sports streaming platform (via Craftsmen and M2A Media)
+- Added subscriptions to the **Portwallet** payment gateway, growing recurring revenue by 20%
+- Cut developer environment setup from 7 days to under an hour, and production crashes from 2–3 a week to zero
 
----
+## Experience
 
-## 💻 Tech Stack
+| Role | Company | When |
+| --- | --- | --- |
+| Lead Software Engineer | Innospace Infotech | Nov 2025 – now |
+| Lead Software Engineer | [Flarie](https://www.flarie.com) | Jul 2023 – Sep 2025 |
+| Software Development Engineer II | Craftsmen (M2A Media, DAZN) | Dec 2020 – Jun 2023 |
+| Lead Application Engineer | iDare Bangladesh | May 2020 – Nov 2020 |
+| Senior Software Engineer | Portonics | Mar 2019 – May 2020 |
+| Senior Software Engineer | Inovio | Oct 2015 – Feb 2019 |
+| Senior Software Engineer | Workspace Infotech | Jun 2013 – Jun 2015 |
+| Software Engineer | Bengal Solutions | Jun 2011 – May 2013 |
 
-**Languages:**  
-`TypeScript` · `JavaScript` · `Python` · `SQL`
+## Side projects
 
-**Frameworks:**  
-`NestJS` · `Express` · `Django` · `FastAPI`
+| Project | What it is |
+| --- | --- |
+| [Oxbench](https://github.com/zahedul/oxbench) | A Rust desktop workbench: sixteen everyday developer tools in one offline app for macOS, Windows and Linux |
+| [DB Refresh](https://github.com/zahedul/db-refresh) | A native macOS app (Rust, Dioxus) that finds PostgreSQL dumps in S3 and restores them locally in one click |
+| [quick0](https://github.com/zahedul/quick0) | Manage Auth0 users quickly |
+| [leetcode-ts](https://github.com/zahedul/leetcode-ts) | LeetCode solutions in TypeScript, with test cases |
 
-**Cloud & DevOps:**  
-`AWS` · `Terraform` · `Docker` · `GitHub Actions` · `Jenkins`
+## Tech
 
-**Databases:**  
-`DynamoDB` (Single Table Design) · `MySQL` · `PostgreSQL` · `MongoDB`
+[![Tech stack](https://skillicons.dev/icons?i=ts,nodejs,nestjs,python,django,fastapi,rust,postgres,mysql,mongodb,redis,aws,terraform,docker,githubactions,jenkins&perline=16)](https://skillicons.dev)
 
-**Other:**  
-`CI/CD` · `Serverless Architecture` · `Event-Driven Design` · `Clean Code` · `Testing (Jest, Pytest)`
+- **Languages:** TypeScript, JavaScript, Python, Rust, SQL
+- **Frameworks:** Node.js, NestJS, Express, Django, FastAPI
+- **Data:** PostgreSQL, MySQL, DynamoDB, MongoDB, Redis
+- **Cloud and DevOps:** AWS (ECS, EC2, Lambda, S3, RDS, SNS/SQS, CloudFront), Docker, Terraform, GitHub Actions, Jenkins, Datadog
+- **Architecture:** microservices, event-driven and distributed systems, system design, performance optimization, LLM API integration
 
 ---
 
-## 📈 Career Highlights
-
-- 🏆 Designed and scaled Flarie’s GameCenter competition modules handling millions of requests/day  
-- ⛓️ Implemented complex reward systems, leaderboard modules, and player interactions using DynamoDB + Lambda  
-- 🧠 Spearheaded adapter-driven integrations with multiple CRM and marketing platforms  
-- 📺 Previously contributed to live-streaming tech stacks at **Craftsmen** used by **BBC**, **DAZN**, and **Sony**
-
----
-
-## 📈 GitHub Stats
-
-![Zahedul's GitHub Stats](https://github-readme-stats.vercel.app/api?username=zahedul&show_icons=true&theme=tokyonight&count_private=true)
-
----
-
-## 🔗 Connect With Me
-
-[![LinkedIn](https://img.shields.io/badge/-LinkedIn-0A66C2?logo=linkedin&logoColor=white&style=for-the-badge)](https://www.linkedin.com/in/zahedul-alam)
-[![Email](https://img.shields.io/badge/-Email-EA4335?logo=gmail&logoColor=white&style=for-the-badge)](mailto:zalam015@gmail.com)
-[![GitHub](https://img.shields.io/badge/-GitHub-181717?logo=github&logoColor=white&style=for-the-badge)](https://github.com/zahedul)
-
----
-
-
-> “Build things that scale. Solve problems that matter.”
+> Build things that scale. Solve problems that matter.
