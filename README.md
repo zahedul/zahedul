@@ -1,26 +1,26 @@
-# Zahedul Alam
+<a href="https://zahedul.github.io"><img src="https://zahedul.github.io/og.png" alt="Zahedul Alam, engineering leader and software architect" width="100%"></a>
 
-**Engineering Leader · Software Architect · Backend & Cloud**<br>
-Lead Software Engineer at Innospace Infotech · Dhaka, Bangladesh
+**Lead Software Engineer at Innospace Infotech** · Dhaka, Bangladesh
 
 I design, build and modernize distributed systems and cloud-native platforms, and lead the teams that run them. 15+ years across backend engineering, architecture and delivery, mostly with Node.js, NestJS, TypeScript, Python, PostgreSQL and AWS.
 
-[![Website](https://img.shields.io/badge/Website-zahedul.github.io-111?style=flat)](https://zahedul.github.io) [![LinkedIn](https://img.shields.io/badge/LinkedIn-zahedul--alam-0A66C2?logo=linkedin&logoColor=white&style=flat)](https://www.linkedin.com/in/zahedul-alam) [![Email](https://img.shields.io/badge/Email-z.alam015%40gmail.com-EA4335?logo=gmail&logoColor=white&style=flat)](mailto:z.alam015@gmail.com)
+[![Website](https://img.shields.io/badge/website-zahedul.github.io-d6a54e?style=flat-square&labelColor=0a0b0d)](https://zahedul.github.io) [![LinkedIn](https://img.shields.io/badge/linkedin-zahedul--alam-d6a54e?style=flat-square&labelColor=0a0b0d&logo=linkedin&logoColor=d6a54e)](https://www.linkedin.com/in/zahedul-alam) [![Email](https://img.shields.io/badge/email-z.alam015%40gmail.com-d6a54e?style=flat-square&labelColor=0a0b0d&logo=gmail&logoColor=d6a54e)](mailto:z.alam015@gmail.com)
+
+## Impact
+
+- **15+ years** building backend systems, since 2011
+- **12–15 people** led across engineering, design, QA and PM
+- **40M+ records** in the databases I tune
+- **20× faster builds** after moving 12+ microservices at Flarie to Node.js 20
+- **~2 days** to ship a new CRM integration, across 12+ built (HubSpot, Salesforce, Zoho)
+- **7 days → 1 hour** for developer environment setup, and production crashes from 2–3 a week to zero
 
 ## Currently
 
-- Leading a cross-functional team of 12–15 across backend, frontend, UI/UX, QA and project management
-- Driving architecture for enterprise ERP platforms on Node.js, NestJS and PostgreSQL
-- Modernizing legacy systems (Oracle to PostgreSQL) and tuning databases with 40M+ records
+- Leading a cross-functional team of 12–15 across backend, frontend, UI/UX, QA and project management at Innospace Infotech
+- Setting technical direction for enterprise ERP platforms on Node.js, NestJS and PostgreSQL
+- Moving legacy systems from Oracle to PostgreSQL and tuning databases with 40M+ records
 - Running AWS infrastructure (ECS, RDS, S3, CloudFront, ALB) with CI/CD on CodePipeline and GitHub Actions
-
-## Highlights
-
-- Migrated 12+ microservices from Node.js 14 to 20 at **Flarie**, closing security vulnerabilities and making builds 20x faster
-- Built 12+ CRM integrations (HubSpot, Salesforce, Zoho) on Strategy and Factory patterns, cutting each new one to about two days
-- Optimized backend services for **DAZN**'s global live sports streaming platform (via Craftsmen and M2A Media)
-- Added subscriptions to the **Portwallet** payment gateway, growing recurring revenue by 20%
-- Cut developer environment setup from 7 days to under an hour, and production crashes from 2–3 a week to zero
 
 ## Experience
 
@@ -35,6 +35,8 @@ I design, build and modernize distributed systems and cloud-native platforms, an
 | Senior Software Engineer | Workspace Infotech | Jun 2013 – Jun 2015 |
 | Software Engineer | Bengal Solutions | Jun 2011 – May 2013 |
 
+Full details on [zahedul.github.io](https://zahedul.github.io/#experience).
+
 ## Side projects
 
 | Project | What it is |
@@ -44,15 +46,15 @@ I design, build and modernize distributed systems and cloud-native platforms, an
 | [quick0](https://github.com/zahedul/quick0) | Manage Auth0 users quickly |
 | [leetcode-ts](https://github.com/zahedul/leetcode-ts) | LeetCode solutions in TypeScript, with test cases |
 
-## Tech
+## Stack
 
-[![Tech stack](https://skillicons.dev/icons?i=ts,nodejs,nestjs,python,django,fastapi,rust,postgres,mysql,mongodb,redis,aws,terraform,docker,githubactions,jenkins&perline=16)](https://skillicons.dev)
+[![Tech stack](https://skillicons.dev/icons?i=ts,nodejs,nestjs,python,django,fastapi,rust,postgres,mysql,mongodb,redis,aws,terraform,docker,githubactions,jenkins&perline=8&theme=dark)](https://skillicons.dev)
 
 - **Languages:** TypeScript, JavaScript, Python, Rust, SQL
 - **Frameworks:** Node.js, NestJS, Express, Django, FastAPI
 - **Data:** PostgreSQL, MySQL, DynamoDB, MongoDB, Redis
-- **Cloud and DevOps:** AWS (ECS, EC2, Lambda, S3, RDS, SNS/SQS, CloudFront), Docker, Terraform, GitHub Actions, Jenkins, Datadog
-- **Architecture:** microservices, event-driven and distributed systems, system design, performance optimization, LLM API integration
+- **Cloud and delivery:** AWS (ECS, EC2, Lambda, S3, RDS, SNS/SQS, CloudFront), Docker, Terraform, GitHub Actions, Jenkins, Datadog
+- **Architecture:** microservices, event-driven and distributed systems, legacy modernization, LLM API integration
 
 ---
 
