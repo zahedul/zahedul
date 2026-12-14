@@ -1,6 +1,7 @@
-<a href="https://zahedul.github.io"><img src="https://zahedul.github.io/og.png" alt="Zahedul Alam, engineering leader and software architect" width="100%"></a>
+# Zahedul Alam
 
-**Lead Software Engineer at Innospace Infotech** · Dhaka, Bangladesh
+**Engineering Leader · Software Architect · Backend & Cloud**<br>
+Lead Software Engineer at Innospace Infotech · Dhaka, Bangladesh
 
 I design, build and modernize distributed systems and cloud-native platforms, and lead the teams that run them. 15+ years across backend engineering, architecture and delivery, mostly with Node.js, NestJS, TypeScript, Python, PostgreSQL and AWS.
 
