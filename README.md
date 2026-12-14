@@ -1,86 +1,46 @@
-# 👋 Hi, I'm Zahedul Alam
+# Zahedul Alam
 
-🎯 **Lead Software Engineer** | 🇧🇩 Dhaka, Bangladesh  
-🚀 Building scalable backend systems using **Node.js**, **TypeScript**, **Python**, and **AWS**  
-🔧 Passionate about **microservices**, **serverless**, **infrastructure as code**, and **clean architecture**
+**Lead Software Engineer at [Flarie](https://www.flarie.com)** · Dhaka, Bangladesh
 
-![TypeScript](https://img.shields.io/badge/-TypeScript-3178C6?logo=typescript&logoColor=white&style=for-the-badge)
-![Node.js](https://img.shields.io/badge/-Node.js-339933?logo=node.js&logoColor=white&style=for-the-badge)
-![NestJS](https://img.shields.io/badge/-NestJS-E0234E?logo=nestjs&logoColor=white&style=for-the-badge)
-![JavaScript](https://img.shields.io/badge/-JavaScript-F7DF1E?logo=javascript&logoColor=black&style=for-the-badge)
-![Python](https://img.shields.io/badge/-Python-3776AB?logo=python&logoColor=white&style=for-the-badge)
-![Django](https://img.shields.io/badge/-Django-092E20?logo=django&logoColor=white&style=for-the-badge)
-![PostgreSQL](https://img.shields.io/badge/-PostgreSQL-336791?logo=postgresql&logoColor=white&style=for-the-badge)
-![MySQL](https://img.shields.io/badge/-MySQL-4479A1?logo=mysql&logoColor=white&style=for-the-badge)
-![MongoDB](https://img.shields.io/badge/-MongoDB-47A248?logo=mongodb&logoColor=white&style=for-the-badge)
-![DynamoDB](https://img.shields.io/badge/-DynamoDB-4053D6?logo=amazon-dynamodb&logoColor=white&style=for-the-badge)
-![AWS](https://img.shields.io/badge/-AWS-232F3E?logo=amazon-aws&logoColor=white&style=for-the-badge)
-![Terraform](https://img.shields.io/badge/-Terraform-7B42BC?logo=terraform&logoColor=white&style=for-the-badge)
-![Docker](https://img.shields.io/badge/-Docker-2496ED?logo=docker&logoColor=white&style=for-the-badge)
-![Jenkins](https://img.shields.io/badge/-Jenkins-D24939?logo=jenkins&logoColor=white&style=for-the-badge)
----
+I build scalable backend systems with Node.js, TypeScript, Python and AWS. I care most about event-driven and serverless architecture, infrastructure as code, and clean, testable code. I also mentor engineers and push for good engineering practice on every team I join.
 
-## 🧠 What I Do
+[![Website](https://img.shields.io/badge/Website-zahedul.github.io-111?style=flat)](https://zahedul.github.io) [![LinkedIn](https://img.shields.io/badge/LinkedIn-zahedul--alam-0A66C2?logo=linkedin&logoColor=white&style=flat)](https://www.linkedin.com/in/zahedul-alam) [![Email](https://img.shields.io/badge/Email-zalam015%40gmail.com-EA4335?logo=gmail&logoColor=white&style=flat)](mailto:zalam015@gmail.com)
 
-- 🛠️ Lead platform and module development at [Flarie](https://www.flarie.com), with a focus on advergaming and high-performance backends  
-- ☁️ Architect event-driven, serverless systems on AWS using DynamoDB, Lambda, SQS, SNS, and more  
-- 📦 Build backend APIs and data pipelines using **NestJS**, **Python**, **Django**, and **FastAPI**  
-- 🔁 Design resilient systems using CI/CD, Terraform, and GitHub Actions  
-- 🧩 Integrate 3rd-party APIs like HubSpot, Zoho, and CRM providers using Adapter + Factory patterns  
-- 👥 Mentor engineers and promote engineering best practices  
+## Currently
 
----
+- Leading platform and module development at Flarie (advergaming), with a focus on high-performance backends
+- Designing event-driven, serverless systems on AWS: Lambda, DynamoDB (single-table design), SQS, SNS
+- Building APIs and data pipelines with NestJS, Django and FastAPI
+- Integrating CRM and marketing platforms (HubSpot, Zoho and others) behind adapter and factory patterns
 
-## 📌 Previous Experience
+## Highlights
 
-- **Craftsmen (via M2Amedia)** – Delivered video streaming & VOD systems used by BBC, DAZN, Sony  
-- **iDare** – Built analytical engines for the petroleum industry using Python, Pandas, NumPy  
-- **Portonics** – Developed payment gateway solutions and subscription systems  
-- **Inovio / Workspace / Bengal Solutions** – Led and delivered full-stack products for global clients  
+- Designed and scaled Flarie's GameCenter competition modules, which handle millions of requests a day
+- Built reward, leaderboard and player-interaction systems on DynamoDB and Lambda
+- **Craftsmen (via M2A Media)**: video streaming and VOD systems used by BBC, DAZN and Sony
+- **iDare**: analytical engines for the petroleum industry with Python, Pandas and NumPy
+- **Portonics**: payment gateway and subscription systems
+- **Inovio, Workspace, Bengal Solutions**: led and delivered full-stack products for global clients
 
----
+## Side projects
 
-## 💻 Tech Stack
+| Project | What it is |
+| --- | --- |
+| [Oxbench](https://github.com/zahedul/oxbench) | A Rust desktop workbench: sixteen everyday developer tools in one offline app for macOS, Windows and Linux |
+| [DB Refresh](https://github.com/zahedul/db-refresh) | A native macOS app (Rust, Dioxus) that finds PostgreSQL dumps in S3 and restores them locally in one click |
+| [quick0](https://github.com/zahedul/quick0) | Manage Auth0 users quickly |
+| [leetcode-ts](https://github.com/zahedul/leetcode-ts) | LeetCode solutions in TypeScript, with test cases |
 
-**Languages:**  
-`TypeScript` · `JavaScript` · `Python` · `SQL`
+## Tech
 
-**Frameworks:**  
-`NestJS` · `Express` · `Django` · `FastAPI`
+[![Tech stack](https://skillicons.dev/icons?i=ts,nodejs,nestjs,python,django,fastapi,rust,postgres,mysql,mongodb,aws,terraform,docker,githubactions,jenkins&perline=15)](https://skillicons.dev)
 
-**Cloud & DevOps:**  
-`AWS` · `Terraform` · `Docker` · `GitHub Actions` · `Jenkins`
-
-**Databases:**  
-`DynamoDB` (Single Table Design) · `MySQL` · `PostgreSQL` · `MongoDB`
-
-**Other:**  
-`CI/CD` · `Serverless Architecture` · `Event-Driven Design` · `Clean Code` · `Testing (Jest, Pytest)`
+- **Languages:** TypeScript, JavaScript, Python, Rust, SQL
+- **Frameworks:** NestJS, Express, Django, FastAPI
+- **Data:** DynamoDB (single-table design), PostgreSQL, MySQL, MongoDB
+- **Cloud and DevOps:** AWS (Lambda, SQS, SNS, Step Functions), Terraform, Docker, GitHub Actions, Jenkins
+- **Practices:** event-driven design, serverless, CI/CD, clean architecture, testing with Jest and Pytest
 
 ---
 
-## 📈 Career Highlights
-
-- 🏆 Designed and scaled Flarie’s GameCenter competition modules handling millions of requests/day  
-- ⛓️ Implemented complex reward systems, leaderboard modules, and player interactions using DynamoDB + Lambda  
-- 🧠 Spearheaded adapter-driven integrations with multiple CRM and marketing platforms  
-- 📺 Previously contributed to live-streaming tech stacks at **Craftsmen** used by **BBC**, **DAZN**, and **Sony**
-
----
-
-## 📈 GitHub Stats
-
-![Zahedul's GitHub Stats](https://github-readme-stats.vercel.app/api?username=zahedul&show_icons=true&theme=tokyonight&count_private=true)
-
----
-
-## 🔗 Connect With Me
-
-[![LinkedIn](https://img.shields.io/badge/-LinkedIn-0A66C2?logo=linkedin&logoColor=white&style=for-the-badge)](https://www.linkedin.com/in/zahedul-alam)
-[![Email](https://img.shields.io/badge/-Email-EA4335?logo=gmail&logoColor=white&style=for-the-badge)](mailto:zalam015@gmail.com)
-[![GitHub](https://img.shields.io/badge/-GitHub-181717?logo=github&logoColor=white&style=for-the-badge)](https://github.com/zahedul)
-
----
-
-
-> “Build things that scale. Solve problems that matter.”
+> Build things that scale. Solve problems that matter.
